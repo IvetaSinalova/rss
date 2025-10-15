@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Articles</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <div>
+        <div>
+            <h1>Articles</h1>
+            <h2>{{ digest.name }}</h2>
+        <div>
+      <div class="items-list">
+        {% for article in articles %}
+        <li class="item">
+          <ul>
+            <a href="{% url 'article_page' article_id=article.id %}"
+              >{{ article.title }}</a
+            >
+          </ul>
+        </li>
+        {% endfor %}
+      </div>
+    </div>
+  </body>
+</html>

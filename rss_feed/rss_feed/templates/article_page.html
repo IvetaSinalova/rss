@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ article.title }}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <h1>{{ article.title }}</h1>
+    <p><strong>Source:</strong> {{ article.source }}</p>
+    <p><strong>Published:</strong> {{ article.published|date:"d M, Y" }}</p>
+    <p>{{ article.summary }}</p>
+    <p><a href="{{ article.link }}" target="_blank">Read full article</a></p>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: #f8fafc;
+    margin: 0;
+    padding: 40px;
+    color: #1e293b;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: 0px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 0px;
+    font-style: italic;
+    font-weight: normal;
+}
+
+.items-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.item {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.item a {
+    text-decoration: none;
+    color: #0f172a;
+    display: block;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 1.5rem;
+
+}
+
+.item p {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
